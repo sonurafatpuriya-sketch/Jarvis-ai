@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Mobile Assistant & Termux Companion",
+  "description": "Futuristic J.A.R.V.I.S. voice assistant for mobile and Termux with voice control in English and Hinglish, real device diagnostics, flashlight control, app launcher, and Android bridge.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
